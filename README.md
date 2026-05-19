@@ -5,7 +5,7 @@ A full-stack web application for team project management, task assignment, and p
 **Built by Ethara AI**
 
 🔗 **Live URL:** [https://web-production-228f7.up.railway.app](https://web-production-228f7.up.railway.app)  
-📦 **GitHub Repo:** [https://github.com/HassamUmar/TeamTracker](https://github.com/HassamUmar/TeamTracker.git)
+📦 **GitHub Repo:** [https://github.com/Vatsalla5/Team_Task_manager.git](https://github.com/Vatsalla5/Team_Task_manager.git.git)
 
 ---
 
@@ -34,7 +34,7 @@ A full-stack web application for team project management, task assignment, and p
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/Manas1718/Team-Task-Manager.git
+git clone https://github.com/Vatsalla5/Team_Task_manager.git
 cd Team-Task-Manager
 npm install
 npm run build
@@ -126,7 +126,7 @@ ethara-task-manager/
 ## ✅ Submission Checklist
 
 - [x] Live URL: https://web-production-228f7.up.railway.app
-- [x] GitHub Repo: https://github.com/HassamUmar/TeamTracker
+- [x] GitHub Repo: https://github.com/Vatsalla5/Team_Task_manager.git
 - [x] README documentation
 - [ ] 2–5 min demo video
 
